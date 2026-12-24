@@ -1,3 +1,4 @@
+#if !defined(ARDUINO_ARCH_ESP32) || __has_include(<driver/rmt.h>)
 /*-------------------------------------------------------------------------
 NeoPixel library helper functions for Esp32.
 
@@ -373,4 +374,5 @@ void NeoEsp32RmtInvertedSpeedGs1903::Translate(const void* src,
         RmtBit0, RmtBit1, RmtDurationReset);
 }
 
+#endif
 #endif
